@@ -1,4 +1,4 @@
-# head1 Support Tools for the new Admin Console
+# Support Tools for the new Admin Console
 ## Features:
 ### System Performance
  Live graph of the Memory and CPU usage.
@@ -67,5 +67,5 @@ Review last execution times and cron settings of your jobs, can manually trigger
 
 Note that the Alfresco cron expression differs from the ISO one in one more field (seconds), manually triggering one job will not count as "last execution", this only applies for normal executions.
 
-Use carefully, triggering a lucene backup may cause a sys outage for a couple of minutes ie.
+Use carefully, triggering a Lucene backup may cause a sys outage for a couple of minutes ie.
 
