@@ -18,7 +18,8 @@ The Share log4j jmx Appender is not configured to listen (this is not enabled by
 
 
 To configure this you have to add to the file [tomcat]/webapps/share/WEB-INF/clasees/log4j.properties this configuration:
-`
+
++
 log4j.rootLogger=error, Console, File, jmxlogger2
 log4j.appender.jmxlogger2=jmxlogger.integration.log4j.JmxLogAppender
 log4j.appender.jmxlogger2.layout=org.apache.log4j.PatternLayout
@@ -26,7 +27,7 @@ log4j.appender.jmxlogger2.layout.ConversionPattern=%-5p %c[1] - %m%n
 log4j.appender.jmxlogger2.ObjectName=jmxlogger:type=LogEmitterShare
 log4j.appender.jmxlogger2.threshold=debug
 log4j.appender.jmxlogger2.serverSelection=platform
-`
++
 
 And copy the file [tomcat]/webapps/alfresco/WEB-INF/lib/jmxlogger-log4j-0.1.0-AlfrescoPatched.jar to [tomcat]/webapps/share/WEB-INF/lib/ 
 
