@@ -5,12 +5,12 @@
 
  The graph uses a recursive call to refresh data every 2 seconds, its a lightweight webscript that will execute a JMX bean operation so minimal impact may be noticed on serverside and then returns a json to the caller.
 
- Graph tracing is done using Smoothie library with some minor modifications that I added.
+ Graph tracing is done using Smoothie library with some minor modifications that I added, this library does not work on IE8.
 
 ### Log4JSettings
  Change live and easily one class to debug and tail system log remotely with a nice UI and only 2 clicks.
  
- There is one requirement for the "Tail" operation, this relies on a custom log4 appender called "JMXLogger" that I took from log4j and added 2 new jmx bean operations, "settailsize" and "tail" see them though Jconsole.
+ There is one requirement for the "Tail" operation, this relies on a custom log4 appender called "JMXLogger" that I took from log4j and added 2 new jmx bean operations, "settailsize" and "tail", you can see them through Jconsole Mbeans tab.
 
 In order to work this requires to add to the file `[tomcat]/webapps/alfresco/WEB-INF/clasees/log4j.properties` this configuration:
 
@@ -39,7 +39,7 @@ To configure this you have to add to the file `[tomcat]/webapps/share/WEB-INF/cl
 
 And copy the file `[tomcat]/webapps/alfresco/WEB-INF/lib/jmxlogger-log4j-0.1.0-AlfrescoPatched.jar` to `[tomcat]/webapps/share/WEB-INF/lib/` 
 
-Default tail size is 25000 chareacters, any older messages will be trimmed out.
+Default tail size is 25000 characters, any older messages will be trimmed out.
 
 ### Live Thread-dump 
 Thread-dump generation and comparator to troubleshoot performance problems and deadlocks
@@ -65,7 +65,9 @@ To test some dummy files are added internally but not all mimetypes, is expected
 ### Scheduled Jobs 
 Review last execution times and cron settings of your jobs, can manually trigger one.
 
-Note that the Alfresco cron expression differs from the ISO one in one more field (seconds), manually triggering one job will not count as "last execution", this only applies for normal executions.
+Note that the Alfresco cron expression differs from the ISO one in one extra field (seconds).
 
-Use carefully, triggering a Lucene backup may cause a sys outage for a couple of minutes ie.
+Manually triggering one job will not count as "last execution", this only applies for normal executions.
+
+Use carefully, i.e.: triggering a Lucene backup may cause a sys outage for a couple of minutes.
 
