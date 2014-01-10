@@ -71,3 +71,14 @@ Manually triggering one job will not count as "last execution", this only applie
 
 Use carefully, i.e.: triggering a Lucene backup may cause a sys outage for a couple of minutes.
 
+#### 1.4 Added 2 new tools:
+
+### Hotthreads
+To detect which thread is consuming more CPU time. It analyzes during 1 second the cpu time consumed by every thread.
+
+The 5 most consuming threads will be displayed with a stacktrace of the thread.
+
+You can generate as many as you need and navigate through them to compare. Save all and study later (this may not work on IE8 due the functions used to save, copy and paste manually). 
+
+### JMX Settings
+To find which beans have values overridden from the DB and revert them to the values on the properties files, use with care
