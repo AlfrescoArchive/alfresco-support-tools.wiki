@@ -82,3 +82,7 @@ You can generate as many as you need and navigate through them to compare. Save 
 
 ### JMX Settings
 To find which beans have values overridden from the DB and revert them to the values on the properties files, use with care
+
+### Thread Sampler
+This new feature allows you to see what each thread on the system is doing, every 5 seconds a threadump is taken and displayed as a new column, threads are colored depending on their status and clicking on one of them displays the stacktrace. If a thread has not changed since the previous call it will display the "<" symbol.  Threadumps can be saved on json format to send them to a support ticket or loaded later using the same page to analyze them. I'm aware of some issues on the Load/save buttons on ie7.
+
