@@ -27,7 +27,7 @@ Few examples of how to use the tail log for message filtering:
 
 1.  _http://alfrescoURL/tailLog?context=Alfresco&filter=org.alfresco.repo_ - one of the basic examples of how powerful the Tail Log can be, is by viewing the logs from a specific Java Package.
 
-2.  _http://alfrescoURL/tailLog?context=Alfresco&filter=org.alfresco.repo.web&filter=org.alfresco.repo.admin_ - another simple example of a query that shows all the logs of the "org.alfresco.repo.web" and "org.alfresco.repo.admin" classes and their childs.
+2.  _http://alfrescoURL/tailLog?context=Alfresco&filter=org.alfresco.repo.web&filter=org.alfresco.repo.admin_ - another simple example of a query that shows all the logs of the "org.alfresco.repo.web" and "org.alfresco.repo.admin" classes and their children.
 
 3.  _http://alfrescoURL/tailLog?context=Alfresco&filter=DEBUG&filter=WARN_ - a basic query that shows only the log levels that have the value from the filter.
 
